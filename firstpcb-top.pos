@@ -1,0 +1,14 @@
+### Footprint positions - created on 2025-11-14T19:48:46+0530 ###
+### Printed by KiCad version 9.0.6
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                   Package                                              PosX       PosY       Rot  Side
+C1        100nf                 C_0402_1005Metric_Pad0.74x0.62mm_HandSolder      155.0000  -132.0000   90.0000  top
+C2        C_Polarized           CP_Elec_6.3x5.3                                  150.7500  -129.7500   90.0000  top
+C3        100nf                 C_0402_1005Metric_Pad0.74x0.62mm_HandSolder      155.1000  -136.1325  -90.0000  top
+C4        C_Polarized           CP_Elec_6.3x5.3                                  150.7500  -139.5000  -90.0000  top
+C5        100nf                 C_0402_1005Metric_Pad0.74x0.62mm_HandSolder      169.0000  -132.7500   90.0000  top
+J1        USB_B_Micro           USB_Micro-B_Molex_47346-0001                     143.2900  -136.6000  -90.0000  top
+J2        Screw_Terminal_01x02  TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm   174.9675  -136.0000   90.0000  top
+U1        AMS1117CD-3.3         TO-252-3_TabPin2                                 162.0650  -133.4750    0.0000  top
+## End

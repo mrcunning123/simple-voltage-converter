@@ -1,0 +1,6 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"J2";"TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm";1;"Screw_Terminal_01x02";;;
+2;"C5,C1,C3";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";3;"100nf";;;
+3;"U1";"TO-252-3_TabPin2";1;"AMS1117CD-3.3";;;
+4;"C2,C4";"CP_Elec_6.3x5.3";2;"C_Polarized";;;
+5;"J1";"USB_Micro-B_Molex_47346-0001";1;"USB_B_Micro";;;
